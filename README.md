@@ -1,52 +1,46 @@
 # Audio Harness
 
-**Makes your headphones sound right, for music and games.** Free, for Windows 11.
+Tune your headphones for music and games. Set each app’s volume from the taskbar.
 
-(It was called Headphone EQ.)
+**[Download for Windows 11](https://github.com/SlippyPenguin/audio-harness/releases/latest/download/HeadphoneEQ-Setup.exe)** · [Install](#install) · [Watch the 26-second demo](demo.mp4)
 
-[![Audio Harness in 26 seconds: pick your headphones, it tunes to your game, and every app has its own volume](demo.webp)](https://github.com/SlippyPenguin/headphone-eq-app/blob/main/demo.mp4)
+Free for Windows 11 on Intel and AMD PCs. No account or separate EQ app needed.
 
-**[▶ Watch it with sound](https://github.com/SlippyPenguin/headphone-eq-app/blob/main/demo.mp4)** (26 seconds)
+[![Audio Harness switches from music to gaming and opens the volume mixer](demo.webp)](demo.mp4)
 
-<img src="app.png" alt="The app window: a sound curve with Music and Gaming buttons" width="300" align="right">
+## Features
 
-### [Download for Windows 11](https://github.com/SlippyPenguin/headphone-eq-app/releases/latest/download/HeadphoneEQ-Setup.exe)
-
-- **Your headphones:** pick yours from more than 6,000.
-- **Your music:** small changes for each song (Apple Music; Spotify is not fully tested).
-- **Your games:** sees which game is running and tunes for it.
-- **Mixer:** volume for each app.
-- **Easy to forget:** sits by the clock and updates itself.
-- **One install:** no other EQ program needed.
-
-<br clear="both">
+- **Headphone EQ.** Pick from over 6,000 headphone profiles. Switch outputs and the app remembers the EQ for each one.
+- **Music.** Audio Harness learns from Apple Music. When a song starts, it can adjust the EQ by up to 1.5 dB. The EQ stays put for the whole song. Spotify support is still in testing.
+- **Gaming.** Auto mode switches to a game’s EQ when you play. Open **Game settings** for audio tips specific to that game.
+- **Mixer.** Right-click the tray icon to turn down one app. Lower your music during a game and the mixer remembers that level next time. When you quit, your usual volume comes back.
 
 ## Install
 
-![How to install: download, open (More info, then Run anyway), click Install, pick your headphones and turn the EQ on](guide.png)
+**Windows audio protection.** To load its unsigned EQ, Audio Harness turns off a Windows protection for audio effects. Removing the EQ restores it unless Equalizer APO is still installed. Some devices can’t accept another audio effect. ARM PCs aren’t supported.
 
-- Windows may warn you, because the app is new and not signed.
-- Turning the EQ on needs a **Yes** to Windows. All sound stops for a moment, also in calls.
-- No restart needed.
+1. [Download the installer](https://github.com/SlippyPenguin/audio-harness/releases/latest/download/HeadphoneEQ-Setup.exe) and open `HeadphoneEQ-Setup.exe`. Windows may warn you because the installer is unsigned.
+2. Choose **Install**, then **Done**. Finish any calls before the next step. Turning on the EQ briefly stops all audio.
+3. Choose **Turn on**, approve the Windows prompt and pick your headphones.
 
-## Had Headphone EQ before?
-- It updates itself to Audio Harness.
-- It asks you to **Switch** to the new EQ. Click it, then Yes.
-- Later it offers to remove **Equalizer APO** (the old helper program).
-- Use Equalizer APO for a microphone or something else? Keep it.
+<details>
+<summary>See the install steps in pictures</summary>
 
-## Good to know
-- Your music, games and settings stay on your PC.
-- It goes online only for updates from this page.
-- To load the EQ, it switches off one Windows protection for sound add-ons. Removing the EQ or the app puts it back (not if Equalizer APO is still installed).
-- Some devices have no room for an EQ. The app tells you.
-- It does not work on ARM PCs.
-- **Sound radar and Rust sound ring** (beta) are off. They **can get a game account banned**. Read the text before you switch one on.
-- To remove it: Windows Settings > Apps > Audio Harness.
+![Four screens showing the download, Windows warning, installer and headphone picker](guide.png)
 
-## Something wrong?
-- In the app: Settings > Report a bug > Copy.
-- [Paste it here](https://github.com/SlippyPenguin/headphone-eq-app/issues). That page is public, so read it first.
+</details>
 
-## Credits
-- [AutoEq](https://github.com/jaakkopasanen/AutoEq) by Jaakko Pasanen, and the people who measured the headphones. DT 990 Pro: oratory1990.
+<details>
+<summary>Upgrading from Headphone EQ</summary>
+
+Headphone EQ updates to Audio Harness automatically. Choose **Switch** to move to the new EQ. If you use Equalizer APO for a microphone or another setup, keep it when the app offers to remove it.
+
+</details>
+
+## Help
+
+- **Privacy.** Audio processing and settings stay on your PC. The app checks GitHub for updates.
+- **Report a bug.** Open **Settings → Report a bug → Copy**. Remove private details before [posting a public issue](https://github.com/SlippyPenguin/audio-harness/issues).
+- **Uninstall.** Open **Windows Settings → Apps → Installed apps → Audio Harness**.
+
+Headphone profiles come from [AutoEq](https://github.com/jaakkopasanen/AutoEq) by Jaakko Pasanen and the people who measured the headphones, including oratory1990 for the DT 990 Pro.
