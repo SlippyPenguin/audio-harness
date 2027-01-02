@@ -14,6 +14,7 @@ Free for Windows 11 on Intel and AMD PCs. No account or separate EQ app needed.
 - **Music.** Audio Harness learns from Apple Music. When a song starts, it can adjust the EQ by up to 1.5 dB. The EQ stays put for the whole song. Spotify support is still in testing.
 - **Gaming.** Auto mode switches to a game’s EQ when you play. Open **Game settings** for audio tips specific to that game.
 - **Mixer.** Right-click the tray icon to turn down one app. Lower your music during a game and the mixer remembers that level next time. When you quit, your usual volume comes back.
+- **Discord voices.** Set the volume of each friend in your call. With Discord open, Audio Harness asks to connect the first time. Press **Authorize** once. For now this only works for people we invited.
 
 ## Install
 
@@ -39,7 +40,7 @@ Headphone EQ updates to Audio Harness automatically. Choose **Switch** to move t
 
 ## Help
 
-- **Privacy.** Audio processing and settings stay on your PC. The app checks GitHub for updates.
+- **Privacy.** Audio processing and settings stay on your PC. The app checks GitHub for updates, and talks to Discord if you connect it.
 - **Report a bug.** Open **Settings → Report a bug → Copy**. Remove private details before [posting a public issue](https://github.com/SlippyPenguin/audio-harness/issues).
 - **Uninstall.** Open **Windows Settings → Apps → Installed apps → Audio Harness**.
 
